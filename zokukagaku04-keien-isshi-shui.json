@@ -22,12 +22,13 @@
    "url": "https://dl.ndl.go.jp/pid/993382"
   }
  ],
- "status": "未校正（NDL 全文 OCR のまま。ルビ・柱・誤認識を含む）",
+ "status": "下校正済み",
+ "proofread_at": "2026-11-29",
  "license": {
   "text": "CC0 1.0"
  },
  "translation": {
-  "count": 19
+  "count": 31
  },
  "blocks": [
   {
@@ -7887,11 +7888,11 @@
   "era": "嘉永2年（1849）7月序",
   "author": "香川景樹（1768〜1843）",
   "blocks": 31,
-  "chars": 22506,
+  "chars": 22151,
   "poems": 631,
   "editions": 1,
   "updated": "2026-11-29",
-  "updated_at": "2026-11-29T16:07:07+09:00",
-  "yaku": 19
+  "updated_at": "2026-11-29T17:03:54+09:00",
+  "yaku": 31
  }
 }
